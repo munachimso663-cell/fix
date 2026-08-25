@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin: 25px 0 20px;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+input {
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button {
+  background: #2563eb;
+  color: white;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.filter-buttons button {
+  flex: 1;
+  color: white;
+}
+
+#engineering-btn {
+  background: #0f766e;
+}
+
+#marketing-btn {
+  background: #9333ea;
+}
+
+#design-btn {
+  background: #ea580c;
+}
+
+.filter-buttons button:hover {
+  opacity: 0.9;
+}
+
+#errmsg {
+  color: crimson;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+#employeeList {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#employeeList li {
+  background: #f8fafc;
+  border-left: 5px solid #2563eb;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+#employeeList li strong {
+  color: #0f172a;
+}
+
+#particularEmployee {
+  background: #e0f2fe;
+  color: #075985;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-weight: 500;
+}
+
+#searchForm {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#searchForm input {
+  flex: 1;
+}
+
+#searchForm button {
+  background: #111827;
+  color: white;
+  padding: 0 20px;
+}
+
+#searchForm button:hover {
+  background: #000;
+}

@@ -1,0 +1,40 @@
+<doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+  </head>
+  <body>
+
+    <h1>EMPLOYEE FORM</h1>
+
+    <form id="EmployeesForm">
+      <input id="nameInput" type="text" placeholder="enter name" />
+
+      <input id="ageInput" type="number" placeholder="enter age" />
+
+      <input id="salaryInput" type="number" placeholder="enter salary" />
+
+      <input id="departmentInput" type="text" placeholder="enter department" />
+      <button type="submit">SUBMIT</button>
+    </form>
+    <h1>Employees</h1>
+
+    <p id="errmsg"></p>
+
+    <button id="engineering-btn">Engineering</button>
+    <button id="marketing-btn">Marketing</button>
+    <button id="design-btn">Design</button>
+
+    <ul id="employeeList"></ul>
+
+    <p id="particularEmployee"></p>
+    <form id="searchForm">
+      <input type="text" id="searchBar" placeholder="Search" />
+      <button type="submit">Search</button>
+    </form>
+    <script src="Script.js"></script>
+  </body>
+</html>
