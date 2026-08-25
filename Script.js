@@ -72,6 +72,12 @@ EmployeesForm.addEventListener("submit", (e) => {
   const Salary = SalaryInput.value;
   const Department = DepartmentInput.value;
 
+  if(Name === "" || Age === "" || Salary ===  "" || Department === ""){
+    Errmsg.textContent = "fill in all"
+  }else{
+    Errmsg.textContent = ""
+  }
+
   if (editingId !== null) {
     employees = employees.map((employee) => {
       if (editingId === employee.id) {
