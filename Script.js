@@ -74,6 +74,7 @@ EmployeesForm.addEventListener("submit", (e) => {
 
   if(Name === "" || Age === "" || Salary ===  "" || Department === ""){
     Errmsg.textContent = "fill in all"
+    return
   }else{
     Errmsg.textContent = ""
   }
